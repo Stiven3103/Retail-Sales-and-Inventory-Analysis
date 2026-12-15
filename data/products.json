@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "product_id": "P016",
+      "name": "Mineral Water 1L Case",
+      "category": "Beverages",
+      "price": 240,
+      "stock": 15,
+      "supplier": "Aqua Pure"
+    },
+    {
+      "product_id": "P017",
+      "name": "Hand Wash 250ml",
+      "category": "Personal Care",
+      "price": 110,
+      "stock": 25,
+      "supplier": "Fresh Home Distributors"
+    },
+    {
+      "product_id": "P018",
+      "name": "Pencil Set",
+      "category": "Stationery",
+      "price": 150,
+      "stock": 2,
+      "supplier": "PaperWorld"
+    }
+  ]
+}

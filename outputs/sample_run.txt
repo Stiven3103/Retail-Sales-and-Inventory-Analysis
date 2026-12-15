@@ -1,0 +1,405 @@
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: File path [data/products.csv]: Imported 15 record(s). Rejected 0.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: File path [data/products.csv]: Imported 3 record(s). Rejected 0.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: File path [data/sales.csv]: Imported 133 record(s). Rejected 0.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: File path [data/sales.csv]: Imported 10 record(s). Rejected 0.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Product ID:   ! Product P001 already exists. Use Update instead.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Product ID: Name: Category [General]: Price (Rs.):   ! Price is missing.
+Price (Rs.): Opening stock:   ! Stock must be at least 0, got -5.
+Opening stock: Supplier (optional): Saved. P020   Honey 500g                 General        Rs.  350.00  stock=25   supplier=Bee Farms
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Product ID:   ! Unknown product ID 'P999'.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Product ID:   Sunflower Oil 1L - Rs.165 - 8 in stock
+Quantity:   ! Quantity must be at least 1, got -2.
+Quantity: Discount % [0]: Sale date YYYY-MM-DD [2026-12-15]:   ! Date '2026-13-45' is invalid. Use a real date in YYYY-MM-DD format.
+Sale date YYYY-MM-DD [2026-12-15]: Sale S0144 recorded. Revenue Rs.445.50. Stock left: 5
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Product ID:   Ball Pen Box of 10 - Rs.80 - 4 in stock
+Quantity: Discount % [0]: Sale date YYYY-MM-DD [2026-12-15]:   ! Only 4 unit(s) of P013 in stock, cannot sell 10.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Product ID, name or category: P001   Basmati Rice 5kg           Grocery        Rs.  450.00  stock=40   supplier=Agro Foods Ltd
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Product ID, name or category: P005   Tea Powder 500g            Beverages      Rs.  260.00  stock=5    supplier=Chai Traders
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Product ID, name or category: No matching product found.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: product_id                   name      category  price  stock                supplier
+      P001       Basmati Rice 5kg       Grocery  450.0     40          Agro Foods Ltd
+      P002       Sunflower Oil 1L       Grocery  165.0      5          Agro Foods Ltd
+      P003           Toor Dal 1kg       Grocery  140.0     35      Daily Needs Supply
+      P004              Sugar 1kg       Grocery   48.0     60      Daily Needs Supply
+      P005        Tea Powder 500g     Beverages  260.0      5            Chai Traders
+      P006    Instant Coffee 100g     Beverages  310.0     22            Chai Traders
+      P007    Bath Soap Pack of 4 Personal Care  180.0      3 Fresh Home Distributors
+      P008          Shampoo 340ml Personal Care  295.0     18 Fresh Home Distributors
+      P009        Toothpaste 150g Personal Care   95.0     45 Fresh Home Distributors
+      P010   Detergent Powder 2kg     Household  320.0     12                 CleanCo
+      P011 Dish Wash Liquid 500ml     Household  135.0      6                 CleanCo
+      P012  Notebook A4 Pack of 5    Stationery  210.0     30              PaperWorld
+      P013     Ball Pen Box of 10    Stationery   80.0      4              PaperWorld
+      P014   Biscuits Family Pack        Snacks   60.0     70          Crunchy Snacks
+      P015      Potato Chips 150g        Snacks   45.0      9          Crunchy Snacks
+      P016  Mineral Water 1L Case     Beverages  240.0     15               Aqua Pure
+      P017        Hand Wash 250ml Personal Care  110.0     25 Fresh Home Distributors
+      P018             Pencil Set    Stationery  150.0      2              PaperWorld
+      P020             Honey 500g       General  350.0     25               Bee Farms
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: How many top products to show [5]: 
+--- SALES SUMMARY ---
+Period             : 2026-01-01 to 2026-08-28
+Transactions       : 144
+Units sold         : 482
+Total revenue      : Rs.81,713.75
+Average sale value : Rs.567.46
+Discounts given    : Rs.2,124.25
+
+Top 5 products by revenue:
+product_id                  name  units_sold  revenue
+      P001      Basmati Rice 5kg          57  25155.0
+      P010  Detergent Powder 2kg          25   7504.0
+      P002      Sunflower Oil 1L          45   7161.0
+      P012 Notebook A4 Pack of 5          30   6184.5
+      P007   Bath Soap Pack of 4          33   5796.0
+
+Top 5 products by units sold:
+product_id                 name  units_sold  revenue
+      P014 Biscuits Family Pack          80  4674.00
+      P001     Basmati Rice 5kg          57 25155.00
+      P009      Toothpaste 150g          50  4621.75
+      P002     Sunflower Oil 1L          45  7161.00
+      P003         Toor Dal 1kg          34  4711.00
+
+Revenue by category:
+     category  units_sold  revenue
+      Grocery         162 38251.00
+Personal Care          97 13763.50
+    Household          43  9900.25
+   Stationery          49  8307.50
+       Snacks         111  6046.50
+    Beverages          20  5445.00
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Month YYYY-MM (press Enter for all months):   month  transactions  units_sold  revenue
+2026-01            23          78 14840.00
+2026-02            21          63 12304.50
+2026-03            23          76 13279.25
+2026-04             0           0     0.00
+2026-05            23          76 11936.00
+2026-06            20          72 12750.25
+2026-07            23          82 12184.25
+2026-08            11          35  4419.50
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Month YYYY-MM (press Enter for all months): No sales recorded for 2026-04.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Month YYYY-MM (press Enter for all months):   ! Month must look like 2026-03.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Reorder level [10]: 
+7 product(s) below reorder level 10:
+product_id                   name      category  stock                supplier  shortfall
+      P018             Pencil Set    Stationery      2              PaperWorld          8
+      P007    Bath Soap Pack of 4 Personal Care      3 Fresh Home Distributors          7
+      P013     Ball Pen Box of 10    Stationery      4              PaperWorld          6
+      P002       Sunflower Oil 1L       Grocery      5          Agro Foods Ltd          5
+      P005        Tea Powder 500g     Beverages      5            Chai Traders          5
+      P011 Dish Wash Liquid 500ml     Household      6                 CleanCo          4
+      P015      Potato Chips 150g        Snacks      9          Crunchy Snacks          1
+Export to outputs/low_stock.csv? (y/n): Saved outputs/low_stock.csv
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Reorder level [10]: No products below the reorder level of 1.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Charts saved: outputs/monthly_revenue.png, outputs/top_products.png
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Reorder level for the report [10]: Report saved to outputs/sales_inventory_report.txt
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: File path [data/sales.csv]: Imported 1 record(s). Rejected 7.
+  ! Row 3: Sale X001 already exists.
+  ! Row 4: Unknown product ID 'P999'.
+  ! Row 5: Quantity must be at least 1, got -3.
+  ! Row 6: Date '2026-02-30' is invalid. Use a real date in YYYY-MM-DD format.
+  ! Row 7: Date is missing.
+  ! Row 8: Quantity must be a whole number, got '1.5'.
+  ! Row 9: Discount must be between 0 and 100, got 150.
+  (details logged to logs/retail.log)
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: File path [data/products.csv]: Imported 1 record(s). Rejected 7.
+  ! Row 3: Product B001 already exists.
+  ! Row 4: Price is missing.
+  ! Row 5: Price must be greater than 0, got -5.
+  ! Row 6: Product name cannot be blank.
+  ! Row 7: Stock must be a whole number, got 'abc'.
+  ! Row 8: Stock must be at least 0, got -3.
+  ! Row 9: Product ID 'B 7' is invalid (use letters, digits, - or _ only, max 20 chars).
+  (details logged to logs/retail.log)
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: File path [data/products.csv]: Imported 0 record(s). Rejected 1.
+  ! The file is empty.
+  (details logged to logs/retail.log)
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: File path [data/products.csv]: Imported 0 record(s). Rejected 1.
+  ! Malformed JSON (Expecting ',' delimiter, line 1).
+  (details logged to logs/retail.log)
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: File path [data/products.csv]: Imported 0 record(s). Rejected 1.
+  ! File not found: data/missing.csv
+  (details logged to logs/retail.log)
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice:   ! Invalid choice, please enter a number from the menu.
+
+============ RETAIL SALES & INVENTORY ============
+ 1. Add product             7. Load sales (CSV/JSON)
+ 2. Update product          8. Sales summary & top products
+ 3. Search product          9. Monthly revenue
+ 4. List all products      10. Low-stock alerts
+ 5. Record a sale          11. Show charts
+ 6. Load products          12. Generate full report
+    (CSV/JSON)              0. Exit
+==================================================
+Enter choice: Goodbye!

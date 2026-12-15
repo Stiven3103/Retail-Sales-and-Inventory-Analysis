@@ -1,0 +1,74 @@
+{
+  "sales": [
+    {
+      "sale_id": "S0134",
+      "product_id": "P017",
+      "quantity": 4,
+      "sale_date": "2026-08-01",
+      "discount_pct": 0
+    },
+    {
+      "sale_id": "S0135",
+      "product_id": "P014",
+      "quantity": 5,
+      "sale_date": "2026-08-20",
+      "discount_pct": 0
+    },
+    {
+      "sale_id": "S0136",
+      "product_id": "P018",
+      "quantity": 2,
+      "sale_date": "2026-08-28",
+      "discount_pct": 5
+    },
+    {
+      "sale_id": "S0137",
+      "product_id": "P018",
+      "quantity": 2,
+      "sale_date": "2026-08-17",
+      "discount_pct": 0
+    },
+    {
+      "sale_id": "S0138",
+      "product_id": "P018",
+      "quantity": 5,
+      "sale_date": "2026-08-19",
+      "discount_pct": 0
+    },
+    {
+      "sale_id": "S0139",
+      "product_id": "P008",
+      "quantity": 3,
+      "sale_date": "2026-08-06",
+      "discount_pct": 0
+    },
+    {
+      "sale_id": "S0140",
+      "product_id": "P011",
+      "quantity": 2,
+      "sale_date": "2026-08-07",
+      "discount_pct": 0
+    },
+    {
+      "sale_id": "S0141",
+      "product_id": "P004",
+      "quantity": 2,
+      "sale_date": "2026-08-08",
+      "discount_pct": 0
+    },
+    {
+      "sale_id": "S0142",
+      "product_id": "P003",
+      "quantity": 3,
+      "sale_date": "2026-08-13",
+      "discount_pct": 0
+    },
+    {
+      "sale_id": "S0143",
+      "product_id": "P014",
+      "quantity": 4,
+      "sale_date": "2026-08-18",
+      "discount_pct": 5
+    }
+  ]
+}

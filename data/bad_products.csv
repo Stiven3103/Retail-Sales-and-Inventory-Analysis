@@ -1,0 +1,9 @@
+product_id,name,category,price,stock,supplier
+B001,Valid Item,Grocery,100,10,Acme
+B001,Duplicate Item,Grocery,100,10,Acme
+B002,No Price,Grocery,,10,Acme
+B003,Negative Price,Grocery,-5,10,Acme
+B004,,Grocery,50,10,Acme
+B005,Bad Stock,Grocery,50,abc,Acme
+B006,Negative Stock,Grocery,50,-3,Acme
+B 7,Bad Id,Grocery,50,3,Acme

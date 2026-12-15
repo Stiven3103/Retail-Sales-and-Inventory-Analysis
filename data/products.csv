@@ -1,0 +1,16 @@
+product_id,name,category,price,stock,supplier
+P001,Basmati Rice 5kg,Grocery,450,40,Agro Foods Ltd
+P002,Sunflower Oil 1L,Grocery,165,8,Agro Foods Ltd
+P003,Toor Dal 1kg,Grocery,140,35,Daily Needs Supply
+P004,Sugar 1kg,Grocery,48,60,Daily Needs Supply
+P005,Tea Powder 500g,Beverages,260,5,Chai Traders
+P006,Instant Coffee 100g,Beverages,310,22,Chai Traders
+P007,Bath Soap Pack of 4,Personal Care,180,3,Fresh Home Distributors
+P008,Shampoo 340ml,Personal Care,295,18,Fresh Home Distributors
+P009,Toothpaste 150g,Personal Care,95,45,Fresh Home Distributors
+P010,Detergent Powder 2kg,Household,320,12,CleanCo
+P011,Dish Wash Liquid 500ml,Household,135,6,CleanCo
+P012,Notebook A4 Pack of 5,Stationery,210,30,PaperWorld
+P013,Ball Pen Box of 10,Stationery,80,4,PaperWorld
+P014,Biscuits Family Pack,Snacks,60,70,Crunchy Snacks
+P015,Potato Chips 150g,Snacks,45,9,Crunchy Snacks

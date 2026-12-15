@@ -1,0 +1,40 @@
+test_empty_data (test_all.TestAnalytics.test_empty_data) ... ok
+test_low_stock_is_strictly_below_level (test_all.TestAnalytics.test_low_stock_is_strictly_below_level) ... ok
+test_month_detail (test_all.TestAnalytics.test_month_detail) ... ok
+test_month_without_sales_is_zero_filled (test_all.TestAnalytics.test_month_without_sales_is_zero_filled) ... ok
+test_products_without_sales (test_all.TestAnalytics.test_products_without_sales) ... ok
+test_summary (test_all.TestAnalytics.test_summary) ... ok
+test_top_products (test_all.TestAnalytics.test_top_products) ... ok
+test_bad_products_file (test_all.TestLoader.test_bad_products_file) ... ok
+test_bad_sales_file (test_all.TestLoader.test_bad_sales_file) ... ok
+test_empty_missing_unsupported_malformed (test_all.TestLoader.test_empty_missing_unsupported_malformed) ... ok
+test_load_sample_files (test_all.TestLoader.test_load_sample_files) ... ok
+test_missing_columns (test_all.TestLoader.test_missing_columns) ... ok
+test_rejections_are_logged (test_all.TestLoader.test_rejections_are_logged) ... ok
+test_bad_product_id (test_all.TestProductValidation.test_bad_product_id) ... ok
+test_blank_name (test_all.TestProductValidation.test_blank_name) ... ok
+test_missing_price (test_all.TestProductValidation.test_missing_price) ... ok
+test_negative_or_fractional_stock (test_all.TestProductValidation.test_negative_or_fractional_stock) ... ok
+test_negative_price (test_all.TestProductValidation.test_negative_price) ... ok
+test_text_price (test_all.TestProductValidation.test_text_price) ... ok
+test_valid_product_defaults (test_all.TestProductValidation.test_valid_product_defaults) ... ok
+test_duplicate_product (test_all.TestRepository.test_duplicate_product) ... ok
+test_duplicate_sale (test_all.TestRepository.test_duplicate_sale) ... ok
+test_historical_sale_keeps_stock (test_all.TestRepository.test_historical_sale_keeps_stock) ... ok
+test_insufficient_stock (test_all.TestRepository.test_insufficient_stock) ... ok
+test_live_sale_reduces_stock (test_all.TestRepository.test_live_sale_reduces_stock) ... ok
+test_next_sale_id (test_all.TestRepository.test_next_sale_id) ... ok
+test_search (test_all.TestRepository.test_search) ... ok
+test_unknown_product_in_sale (test_all.TestRepository.test_unknown_product_in_sale) ... ok
+test_update_and_missing_update (test_all.TestRepository.test_update_and_missing_update) ... ok
+test_discount_range (test_all.TestSaleValidation.test_discount_range) ... ok
+test_fractional_quantity (test_all.TestSaleValidation.test_fractional_quantity) ... ok
+test_invalid_dates (test_all.TestSaleValidation.test_invalid_dates) ... ok
+test_negative_quantity (test_all.TestSaleValidation.test_negative_quantity) ... ok
+test_revenue_with_discount (test_all.TestSaleValidation.test_revenue_with_discount) ... ok
+test_zero_quantity (test_all.TestSaleValidation.test_zero_quantity) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.325s
+
+OK

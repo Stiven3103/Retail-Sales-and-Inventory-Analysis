@@ -1,0 +1,46 @@
+2026-12-15 14:53:26,512 | INFO    | Application started
+2026-12-15 14:53:26,521 | INFO    | Product added: P001
+2026-12-15 14:53:26,522 | INFO    | Product added: P002
+2026-12-15 14:53:26,523 | INFO    | Product added: P003
+2026-12-15 14:53:26,524 | INFO    | Product added: P004
+2026-12-15 14:53:26,525 | INFO    | Product added: P005
+2026-12-15 14:53:26,526 | INFO    | Product added: P006
+2026-12-15 14:53:26,526 | INFO    | Product added: P007
+2026-12-15 14:53:26,527 | INFO    | Product added: P008
+2026-12-15 14:53:26,528 | INFO    | Product added: P009
+2026-12-15 14:53:26,529 | INFO    | Product added: P010
+2026-12-15 14:53:26,530 | INFO    | Product added: P011
+2026-12-15 14:53:26,531 | INFO    | Product added: P012
+2026-12-15 14:53:26,532 | INFO    | Product added: P013
+2026-12-15 14:53:26,533 | INFO    | Product added: P014
+2026-12-15 14:53:26,534 | INFO    | Product added: P015
+2026-12-15 14:53:26,534 | INFO    | Product file 'products.csv': 15 imported, 0 rejected
+2026-12-15 14:53:26,535 | INFO    | Product added: P016
+2026-12-15 14:53:26,535 | INFO    | Product added: P017
+2026-12-15 14:53:26,536 | INFO    | Product added: P018
+2026-12-15 14:53:26,536 | INFO    | Product file 'products.json': 3 imported, 0 rejected
+2026-12-15 14:53:26,699 | INFO    | Sales file 'sales.csv': 133 imported, 0 rejected
+2026-12-15 14:53:26,712 | INFO    | Sales file 'sales_aug.json': 10 imported, 0 rejected
+2026-12-15 14:53:26,713 | INFO    | Product added: P020
+2026-12-15 14:53:27,100 | WARNING | Sales file 'bad_sales.csv' - Row 3: Sale X001 already exists.
+2026-12-15 14:53:27,100 | WARNING | Sales file 'bad_sales.csv' - Row 4: Unknown product ID 'P999'.
+2026-12-15 14:53:27,100 | WARNING | Sales file 'bad_sales.csv' - Row 5: Quantity must be at least 1, got -3.
+2026-12-15 14:53:27,100 | WARNING | Sales file 'bad_sales.csv' - Row 6: Date '2026-02-30' is invalid. Use a real date in YYYY-MM-DD format.
+2026-12-15 14:53:27,101 | WARNING | Sales file 'bad_sales.csv' - Row 7: Date is missing.
+2026-12-15 14:53:27,101 | WARNING | Sales file 'bad_sales.csv' - Row 8: Quantity must be a whole number, got '1.5'.
+2026-12-15 14:53:27,101 | WARNING | Sales file 'bad_sales.csv' - Row 9: Discount must be between 0 and 100, got 150.
+2026-12-15 14:53:27,101 | INFO    | Sales file 'bad_sales.csv': 1 imported, 7 rejected
+2026-12-15 14:53:27,103 | INFO    | Product added: B001
+2026-12-15 14:53:27,103 | WARNING | Product file 'bad_products.csv' - Row 3: Product B001 already exists.
+2026-12-15 14:53:27,103 | WARNING | Product file 'bad_products.csv' - Row 4: Price is missing.
+2026-12-15 14:53:27,103 | WARNING | Product file 'bad_products.csv' - Row 5: Price must be greater than 0, got -5.
+2026-12-15 14:53:27,103 | WARNING | Product file 'bad_products.csv' - Row 6: Product name cannot be blank.
+2026-12-15 14:53:27,103 | WARNING | Product file 'bad_products.csv' - Row 7: Stock must be a whole number, got 'abc'.
+2026-12-15 14:53:27,103 | WARNING | Product file 'bad_products.csv' - Row 8: Stock must be at least 0, got -3.
+2026-12-15 14:53:27,104 | WARNING | Product file 'bad_products.csv' - Row 9: Product ID 'B 7' is invalid (use letters, digits, - or _ only, max 20 chars).
+2026-12-15 14:53:27,104 | INFO    | Product file 'bad_products.csv': 1 imported, 7 rejected
+2026-12-15 14:53:27,104 | ERROR   | Product file 'data/empty_file.csv' rejected: The file is empty.
+2026-12-15 14:53:27,104 | ERROR   | Product file 'data/malformed.json' rejected: Malformed JSON (Expecting ',' delimiter, line 1).
+2026-12-15 14:53:27,104 | ERROR   | Product file 'data/missing.csv' rejected: File not found: data/missing.csv
+2026-12-15 14:53:27,104 | INFO    | Application closed
+2026-12-15 20:29:14,196 | INFO    | Application started
